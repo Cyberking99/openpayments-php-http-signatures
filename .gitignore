@@ -1,0 +1,5 @@
+/vendor/
+/.phpunit.result.cache
+/phpstan-result.cache
+.env
+.php-cs-fixer.cache
