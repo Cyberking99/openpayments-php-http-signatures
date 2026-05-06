@@ -19,7 +19,7 @@ This library is being developed as part of the [Interledger Foundation's SDK Gra
 ## Installation
 
 ```bash
-composer require cyberking99/openpayments-http-message-signatures
+composer require cyberking99/openpayments-php-http-signatures
 ```
 
 ## Usage
